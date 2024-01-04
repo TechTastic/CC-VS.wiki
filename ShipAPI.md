@@ -1,5 +1,5 @@
 ## **ShipAPI**
-_I added a new API to computers placed on Ships to allow for greater access to Ship information! It also will appear as the Ship's name at the time of startup!_
+_I added a new API to computers placed on Ships to allow for greater access to Ship information! It will appear listed as both "ship" and as the Ship's name at the time of startup!_
 
 ### **Functions**
 
