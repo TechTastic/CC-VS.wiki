@@ -205,7 +205,7 @@ print("Ship Name: " .. name)
 ***
 
 #### setName
-`setName(string)`
+`setName(name)`
 
 _This method sets the name of a Ship!_
 ```lua
