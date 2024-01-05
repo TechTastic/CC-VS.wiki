@@ -178,6 +178,21 @@ end
 
 ***
 
+#### getRotationMatrix
+`getRotationMatrix() -> table`
+
+_This method grabs the Ship to World Rotation Matrix as a 4x4 table!_
+```lua
+local matrix = ship.getRotationMatrix()
+
+print("Rotation Matrix")
+for i=1,4,1 do
+    print(textutils.serialize(matrix[i]))
+end
+```
+
+***
+
 #### getSize
 `getSize() -> table`
 
