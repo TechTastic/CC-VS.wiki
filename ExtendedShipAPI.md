@@ -84,3 +84,36 @@ _This method sets a Ship as static!_
 ```lua
 ship.setStatic(true)
 ```
+
+***
+
+#### setScale
+`setScale(scale)`
+
+_This method changes the scale of a Ship!_
+```lua
+ship.setScale(0.5)
+```
+
+
+
+***
+
+#### teleport
+`teleport(teleportSettings)`
+
+_This method teleports a Ship! This is disabled in configs by default!_
+```lua
+while true do
+    local tp = {
+        ["pos"] = {
+            ["x"] = math.random(0, 32) - 8,
+            ["y"] = -58,
+            ["z"] = math.random(0, 32) - 8
+        }
+    }
+    
+    ship.teleport(tp)
+    os.sleep()
+end
+```
