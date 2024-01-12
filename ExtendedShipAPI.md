@@ -1,5 +1,5 @@
 ## **ExtendedShipAPI**
-_This API is an extension of ShipAPI specifically for Command Computers and has inherited the original methods! It will appear listed as both "ship" and as the Ship's name at the time of startup!_
+_This API is an extension of ShipAPI specifically for Command Computers by default and has inherited the original methods! It will appear listed as both "ship" and as the Ship's name at the time of startup!_
 
 ### **Functions**
 
