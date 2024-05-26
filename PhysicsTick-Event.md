@@ -1,7 +1,7 @@
 ## **PhysicsTick Event**
 _This event exposes a Lua-wrapped version of `PhysShipImpl` from the `PhysTickEventHandler` named `LuaPhysShip`. This event is queued on every physics tick, hence its name._
 
-_Note: This is an **opt-in** feature of **CC: VS 0.1.0** and only for computers using `ExtendedShipAPI` (by default, Command Computers)!_
+_Note: This is an **opt-in** feature of **CC: VS 0.1.0** via the new config option and only for computers using `ExtendedShipAPI` (by default, Command Computers)! Also, any computers placed before the opt-in will **NOT** receive the event. They will have to be replaced to start receiving the event!_
 
 ### LuaPhysShip
 
