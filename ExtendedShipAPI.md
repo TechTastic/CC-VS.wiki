@@ -1,7 +1,7 @@
 ## **ExtendedShipAPI**
 _This API is an extension of ShipAPI specifically for Command Computers by default and has inherited the original methods! It will appear listed as both "ship" and as the Ship's name at the time of startup!_
 
-*Note: If enabled, this also exposes the [`physics_ticks`]() event!*
+*Note: If enabled, this also exposes the [`physics_ticks`](https://github.com/TechTastic/CC-VS/wiki/Physics-Ticks-Event) event!*
 
 ### **Functions**
 
