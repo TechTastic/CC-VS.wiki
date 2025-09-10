@@ -57,7 +57,7 @@ print(quaternion.new(vector.new(rot.x, rot.y, rot.z), rot.w)
 #### getVelocity
 `getVelocity() -> table`
 
-_This method grabs the velocity of a Ship!_
+_This method grabs the linear velocity of a Ship!_
 ```lua
 local vel = ship.getVelocity()
 print("X Velocity: " .. vel.x)
@@ -92,7 +92,7 @@ print("Ship ID: " .. id)
 #### getOmega
 `getOmega() -> table`
 
-_This method grabs the omega of a Ship!_
+_This method grabs the rotational velocity of a Ship!_
 ```lua
 local omega = ship.getOmega()
 print("X: " .. omega.x)
@@ -180,7 +180,8 @@ ship.setSlug(name)
 ***
 
 #### transformPositionToWorld
-`transformPositionToWorld( vector or number, number, number ) -> table`
+`transformPositionToWorld( vector ) -> table`
+`transformPositionToWorld( number, number, number ) -> table`
 
 _This method transforms the given position (vector or x, y, z) to the Worldspace position using the given Ship!_
 ```lua
