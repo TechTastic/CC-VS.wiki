@@ -77,9 +77,8 @@ local q = quaternion.identity()
 #### add
 `add( quaternion, quaternion ) -> quaternion`
 
-_This method adds two quaternions together._
-_The resulting quaternion will not be normalized._
-_If you want to add rotations together, use the [`mul`]() function instead._
+_This method adds two quaternions together. The resulting quaternion will not be normalized!_
+_If you want to add rotations together, use the [`mul`](https://github.com/TechTastic/CC-VS/wiki/Quaternion-API#mul) function instead._
 ```lua
 local q1 = quaternion.new()
 local q2 = quaternion.new()
@@ -92,8 +91,7 @@ local q3 = q1:add(q2)
 #### sub
 `sub( quaternion, quaternion ) -> quaternion`
 
-_This method subtracts two quaternions from each other._
-_The resulting quaternion will not be normalized._
+_This method subtracts two quaternions from each other. The resulting quaternion will not be normalized!_
 ```lua
 local q1 = quaternion.new()
 local q2 = quaternion.new()
