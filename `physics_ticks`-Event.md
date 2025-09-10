@@ -1,7 +1,7 @@
-## **PhysicsTick Event**
-_This event exposes a Lua-wrapped version of `PhysShipImpl` from the `PhysTickEventHandler` named `LuaPhysShip`. This event is queued on every physics tick, hence its name._
+## **`physics_tick` Event**
+_This event exposes several Lua-wrapped versions of `PhysShipImpl` from the `PhysTickEventHandler` named `LuaPhysShip`. This event is queued on every game tick._
 
-_Note: This is an **opt-in** feature of **CC: VS 0.1.0** via the new config option and only for computers using `ExtendedShipAPI` (by default, Command Computers)! Also, any computers placed before the opt-in will **NOT** receive the event. They will have to be replaced to start receiving the event!_
+_Note: This is an **opt-in** feature starting from **CC: VS 0.1.0** via the new config option and only for computers using [`ExtendedShipAPI`]() (by default, Command Computers)! Also, any computers placed before the opt-in will **NOT** receive the event. They will have to be replaced to start receiving the event!_
 
 ### LuaPhysShip
 
@@ -38,7 +38,6 @@ _This method indicates whether the Ship is being affected by fluid drag!_
 ```lua
 while true do
     local event, phys = os.pullEvent("physics_tick")
-
     print("Is Ship Affected by Fluid Drag? " + phys.doFluidDrag())
 end
 ```
@@ -48,12 +47,11 @@ end
 #### getInertia
 `getInertia() -> table`
 
-_This method grabs the inertia of a Ship, including the current mass and the Moment of Inertia Tensor!_
+_This method grabs the inertia data of a Ship, including the current mass and the Moment of Inertia Tensor!_
 ```lua
 while true do
     local event, phys = os.pullEvent("physics_tick")
     local inertia = phys.getInertia()
-
     print("Mass: " + inertia.mass)
     print("Moment of Inertia Tensor: " + textutils.serialize(inertia.momentOfInertiaTensor))
 end
@@ -69,7 +67,6 @@ _This method grabs the PoseVel of a Ship, including Velocity, Omega, Position, a
 while true do
     local event, phys = os.pullEvent("physics_tick")
     local poseVel = phys.getPoseVel()
-
     print("Velocity: " + textutils.serialize(poseVel.vel))
     print("Omega: " + textutils.serialize(poseVel.omega))
     print("Position: " + textutils.serialize(poseVel.pos))
