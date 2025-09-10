@@ -5,4 +5,4 @@
 - [ExtendedShipAPI](https://github.com/TechTastic/CC-VS/wiki/ExtendedShipAPI)
 
 ### Events
-- [PhysicsTick](https://github.com/TechTastic/CC-VS/wiki/PhysicsTick-Event)
+- [Physics Ticks](https://github.com/TechTastic/CC-VS/wiki/Physics-Ticks-Event)
