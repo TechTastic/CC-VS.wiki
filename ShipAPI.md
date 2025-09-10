@@ -46,7 +46,7 @@ print("Z Scale: " .. scale.z)
 `getQuaternion() -> table`
 
 _This method grabs the rotation of a Ship as a Quaternion!_
-*Note: This is meant to be used in conjuction with the [Quaternion API]()!*
+*Note: This is meant to be used in conjuction with the [Quaternion API](https://github.com/TechTastic/CC-VS/wiki/Quaternion-API)!*
 ```lua
 local rot = ship.getQuaternion()
 print(quaternion.new(vector.new(rot.x, rot.y, rot.z), rot.w)
