@@ -1,8 +1,9 @@
 [Home](https://github.com/TechTastic/CC-VS/wiki)
 
 ### APIs
-- [ShipAPI](https://github.com/TechTastic/CC-VS/wiki/ShipAPI)
-- [ExtendedShipAPI](https://github.com/TechTastic/CC-VS/wiki/ExtendedShipAPI)
+- [Ship API](https://github.com/TechTastic/CC-VS/wiki/ShipAPI)
+- [Extended Ship API](https://github.com/TechTastic/CC-VS/wiki/ExtendedShipAPI)
+- [Quaternion API](https://github.com/TechTastic/CC-VS/wiki/Quaternion-API)
 
 ### Events
 - [Physics Ticks](https://github.com/TechTastic/CC-VS/wiki/Physics-Ticks-Event)
