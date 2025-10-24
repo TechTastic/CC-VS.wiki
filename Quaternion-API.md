@@ -102,9 +102,9 @@ local q3 = q1:sub(q2)
 ***
 
 #### mul
-`mul( quaternion, number ) -> quaternion`
-`mul( quaternion, quaternion ) -> quaternion`
-`mul( quaternion, vector ) -> vector`
+`mul( quaternion, number ) -> quaternion`  
+`mul( quaternion, quaternion ) -> quaternion`  
+`mul( quaternion, vector ) -> vector`  
 
 _This method multiplies a quaternion by a scalar value, another quaternion, or a vector!_
 - If the input is a number, it acts as a scalar value and scales the resulting quaternion
